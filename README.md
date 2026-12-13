@@ -20,7 +20,13 @@ A modular Windows console implementation of the classic **Snake** game written i
   - Interactive start menu (`Start Game` / `Quit`) and post-game replay loop (`R` / `X`).
 
 ---
+## Screenshots
 
+### Start Menu
+![Start Menu](docs/start-menu.png)
+
+### Gameplay & Pause State
+![Gameplay](docs/gameplay.png)
 ## Project Structure
 
 ```text
